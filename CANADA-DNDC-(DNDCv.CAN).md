@@ -19,7 +19,13 @@ The most prominent of these changes include
 * Improved Evapotranspiration (Penman Monteith, FAO crop coefficient) and soil hydrology dynamics (Campbell unsaturated flow)
 * Root Growth and Density functions
 
-Mr. Brian Grant is an agroecosystem modeller and developer and is the primary manager of the DNDCv.CAN codebase. He works as part of a modelling group under Dr. Ward Smith. Brian began his career with AAFC in 1996 and has nearly 25 years of experience using the DNDC model. His educational background is in biological systems, chemistry and computer science obtained from Carleton University and Laurentian University.
+![](https://github.com/BrianBGrant/DNDCv.CAN/blob/misc/brian1.jpg)
+
+
+
+Mr. **Brian Grant** is an agroecosystem modeller and developer and is the primary manager of the DNDCv.CAN codebase. He works as part of a modelling group under Dr. Ward Smith. Brian began his career with AAFC in 1996 and has nearly 25 years of experience using the DNDC model. His educational background is in biological systems, chemistry and computer science obtained from Carleton University and Laurentian University.
+
+
 
 Dr. Ward Smith is an agroecosytem modeller and developer and leads the Environmental Agroecosystem Modelling Research Lab at AAFC. He began his career in 1988 working on pesticide and carbon modelling research at AAFC and transitioned into a full-time modeller in the mid-90's.  He obtained his Ag-Engineering P.H.D. from McGill University.
 
