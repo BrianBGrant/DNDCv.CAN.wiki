@@ -27,17 +27,17 @@ Mr. **Brian Grant**
 <img src="https://github.com/BrianBGrant/DNDCv.CAN/blob/misc/brian1.jpg" width=100 height=100>
 
 
-is an agroecosystem modeller and developer and is the primary manager of the DNDCv.CAN codebase. He works as part of a modelling group under Dr. Ward Smith. Brian began his career with AAFC in 1996 and has nearly 25 years of experience using the DNDC model. His educational background is in biological systems, chemistry and computer science obtained from Carleton University and Laurentian University.
+is an agroecosystem modeller and developer and is the primary manager of the DNDCv.CAN codebase. He works as a core collaborator in a Environmental Agroecosystem Modelling team lead by Dr. Ward Smith at AAFC. Brian began his career with AAFC in 1996 and has nearly 25 years of experience using the DNDC model. His educational background is in biological systems, chemistry, and computer science obtained from Carleton University and Laurentian University.
 
 
 
 **Dr. Ward Smith** 
 
-<img src="https://github.com/BrianBGrant/DNDCv.CAN/blob/misc/brian1.jpg" width=100 height=100>
+<img src="https://github.com/BrianBGrant/DNDCv.CAN/blob/misc/WardSmith.jpg" width=100 height=100>
 
 
 
-is an agroecosytem modeller and developer and leads the Environmental Agroecosystem Modelling Research Lab at AAFC. He began his career in 1988 working on pesticide and carbon modelling research at AAFC and transitioned into a full-time modeller in the mid-90's.  He obtained his Ag-Engineering P.H.D. from McGill University.
+is an agroecosytem modeller and developer and leads the Environmental Agroecosystem Modelling Research Lab at AAFC. He began his career in 1988 working on pesticide and carbon modelling research at AAFC and transitioned into a full-time modeller in the mid-90's.  He obtained his Ag-Engineering P.H.D. from McGill University. He now conducts research into evaluating integrated management and climate change for Canadian agroecosystems at the farm scale.
 
 **Dr. Changsheng Li.**
 
