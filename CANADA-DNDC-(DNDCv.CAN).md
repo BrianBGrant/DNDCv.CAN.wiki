@@ -20,6 +20,7 @@ The most prominent of these changes include
 * An alternative Command Line version of the model
 * Improved Evapotranspiration (Penman Monteith, FAO crop coefficient) and soil hydrology dynamics (Campbell unsaturated flow)
 * Root Growth and Density functions
+* Alfalfa winterkill integration from AlfaCOLD model
 
 
 **Mr. Brian Grant** 
