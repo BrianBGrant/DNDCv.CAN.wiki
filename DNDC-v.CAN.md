@@ -1,4 +1,4 @@
-Welcome to the DNDCv.CAN wiki!
+**Welcome to the DNDCv.CAN wiki**!
 
 DNDCv.CAN is the Canadian Branch of DNDC being developed by Brian Grant and Ward Smith of Agriculture and AgriFood Canada. The original U.S. Development version of DNDC can be found at https://www.dndc.sr.unh.edu/ 
 
@@ -49,7 +49,8 @@ Born in Xi'an, China in 1941, Li graduated from the University of Science and Te
 
 **Publications** with DNDCv.CAN can be located on ResearchGate at https://www.researchgate.net/profile/Brian-Grant-2/publications
 
----------------------------------------------------------------------------------------------------------------------------------------------------Bienvenue sur le wiki DNDCv.CAN !
+----------------------------------------------------------------------------------------------------------------------------------------------
+**Bienvenue sur le wiki DNDCv.CAN**!
 
 DNDCv.CAN est la branche canadienne du DNDC développée par Brian Grant et Ward Smith d'Agriculture et Agroalimentaire Canada. La version originale du DNDC pour le développement aux États-Unis se trouve à l'adresse https://www.dndc.sr.unh.edu/. 
 
